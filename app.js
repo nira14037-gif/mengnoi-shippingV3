@@ -84,8 +84,8 @@ function makeReceiptImage(x,paper){
   dash();
   (x.items||[]).forEach((it,i)=>{
    y=wrap(it.name||"สินค้า",pad,y,W-pad*2,fs+1,true);
-   row("จำนวน",`${it.qty} ชิ้น`);
-   row("ราคา",`${money(it.price)} / ชิ้น`);
+   row("จำนวน",`${it.qty} ชุด`);
+   row("ราคา",`${money(it.price)} / ชุด`);
    row("ยอดรวม",money(it.qty*it.price),fs+1,true);
    if(i<(x.items||[]).length-1)dash();
   });
